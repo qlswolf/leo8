@@ -1,0 +1,5 @@
+LDI R0, 5
+LDI R1, 2
+ADD R0, R1
+OUT R0
+HALT
