@@ -139,13 +139,13 @@ before including the standard C library or add it as a project preprocessor defi
 Assemble and execute an assembly program:
 
 ```bash
-leo8 add8.asm
+./leo8 add8.asm
 ```
 
 Enable instruction tracing:
 
 ```bash
-leo8 add8.asm --trace
+./leo8 add8.asm --trace
 ```
 
 The assembler automatically generates
